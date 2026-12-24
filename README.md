@@ -48,7 +48,7 @@ docs/research/fact-check.md            documentation sources behind the referenc
 ### Claude Code
 
 ```bash
-claude plugin marketplace add <owner>/fabric-data-science-skills
+claude plugin marketplace add vishk23/fabric-data-science-skills
 ```
 
 ```bash
@@ -58,7 +58,7 @@ claude plugin install fabric-data-science@fabric-data-science-skills
 ### GitHub Copilot CLI
 
 ```bash
-/plugin marketplace add <owner>/fabric-data-science-skills
+/plugin marketplace add vishk23/fabric-data-science-skills
 ```
 
 ```bash
