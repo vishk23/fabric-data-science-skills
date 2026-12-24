@@ -1,0 +1,6 @@
+numpy
+pandas
+scikit-learn
+pytest
+# Optional: enables the FLAML custom-splitter test, which is skipped without it.
+flaml[automl]

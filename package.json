@@ -1,0 +1,7 @@
+{
+  "name": "fabric-data-science-skills",
+  "version": "0.1.0",
+  "description": "Community skills for the Data Science workload in Microsoft Fabric",
+  "license": "MIT",
+  "private": true
+}

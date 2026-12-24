@@ -1,0 +1,24 @@
+{
+  "name": "fabric-data-science-skills",
+  "metadata": {
+    "description": "Community skills for the Data Science workload in Microsoft Fabric",
+    "version": "0.1.0"
+  },
+  "owner": {
+    "name": "fabric-data-science-skills contributors"
+  },
+  "plugins": [
+    {
+      "name": "fabric-data-science",
+      "source": "./",
+      "description": "Train, validate, register and score machine learning models in Microsoft Fabric: MLflow, AutoML with time-aware splits, PREDICT, leakage checks, notebook jobs, graph features",
+      "version": "0.1.0",
+      "skills": [
+        "./skills/datascience-cli"
+      ],
+      "agents": [
+        "./agents/FabricDataScientist.agent.md"
+      ]
+    }
+  ]
+}
